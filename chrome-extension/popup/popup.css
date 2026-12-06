@@ -1,0 +1,172 @@
+:root {
+  --bg: #f4f7f6;
+  --surface: #ffffff;
+  --ink: #1a2b28;
+  --muted: #5c726c;
+  --accent: #1a7368;
+  --accent-hover: #145a52;
+  --line: #d5e0dc;
+  --danger: #a33b3b;
+  --ok: #1a7368;
+  --radius: 10px;
+  --font: "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 380px;
+  max-height: 580px;
+  overflow: auto;
+  font: 13px/1.45 var(--font);
+  color: var(--ink);
+  background:
+    radial-gradient(120% 80% at 0% 0%, #dceeea 0%, transparent 55%),
+    radial-gradient(100% 70% at 100% 0%, #e8efe8 0%, transparent 50%),
+    var(--bg);
+  padding: 14px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+
+.sub {
+  margin: 2px 0 12px;
+  color: var(--muted);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.file-label {
+  margin-top: 10px;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+}
+
+input[type="file"] {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.row.between {
+  justify-content: space-between;
+}
+
+.row input[type="text"] {
+  flex: 1;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+button.primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+button.secondary {
+  background: #e7f1ef;
+  color: var(--accent);
+}
+
+button.ghost {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--line);
+}
+
+button.wide {
+  width: 100%;
+}
+
+.hint {
+  margin: 8px 0 0;
+  color: var(--muted);
+  min-height: 1.2em;
+  white-space: pre-wrap;
+}
+
+.hint.error {
+  color: var(--danger);
+}
+
+.hint.ok {
+  color: var(--ok);
+}
+
+.hidden {
+  display: none !important;
+}
+
+pre#summary-text {
+  margin: 0 0 10px;
+  padding: 8px;
+  background: #f0f5f3;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  font-size: 12px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 4px;
+}
+
+footer a {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
