@@ -34,7 +34,7 @@ export async function parseStatementFile(file, bankHint = "auto") {
     if (!pdfText) pdfText = await extractPdfText(data);
     expenses = parseYandexText(pdfText);
   } else {
-    throw new Error(`Unsupported bank: ${bank}`);
+    throw new Error(`Неподдерживаемый банк: ${bank}`);
   }
 
   return { bank, expenses, pdfText };

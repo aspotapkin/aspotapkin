@@ -1,10 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "Expenses Parser",
+  "name": "Парсер расходов",
   "version": "1.0.0",
-  "description": "Parse T Bank / Ozon / Yandex statements and append expenses to Google Sheets.",
+  "description": "Разбор выписок T Bank / Ozon / Яндекс и запись расходов в Google Таблицы.",
   "action": {
-    "default_title": "Expenses Parser",
+    "default_title": "Парсер расходов",
     "default_popup": "popup/popup.html",
     "default_icon": {
       "16": "icons/icon16.png",

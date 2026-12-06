@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Expenses Parser</title>
+    <title>Парсер расходов</title>
     <link rel="stylesheet" href="popup.css" />
   </head>
   <body>
     <header>
-      <h1>Expenses Parser</h1>
-      <p class="sub">T Bank · Ozon · Yandex → Google Sheets</p>
+      <h1>Парсер расходов</h1>
+      <p class="sub">T Bank · Ozon · Яндекс → Google Таблицы</p>
     </header>
 
     <section class="card" id="auth-section">
@@ -37,10 +37,10 @@
     <section class="card">
       <label for="bank-select">Банк</label>
       <select id="bank-select">
-        <option value="auto">Авто</option>
+        <option value="auto">Автоопределение</option>
         <option value="tbank">T Bank (CSV)</option>
         <option value="ozon">Ozon (PDF)</option>
-        <option value="yandex">Yandex (PDF)</option>
+        <option value="yandex">Яндекс (PDF)</option>
       </select>
 
       <label for="file-input" class="file-label">Выписка</label>
@@ -61,7 +61,7 @@
     </section>
 
     <footer>
-      <a href="../README.md" id="help-link" target="_blank" rel="noreferrer">Установка / OAuth</a>
+      <a href="../README.md" id="help-link" target="_blank" rel="noreferrer">Установка и OAuth</a>
     </footer>
 
     <script type="module" src="popup.js"></script>

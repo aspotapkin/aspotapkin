@@ -1,7 +1,7 @@
 # aspotapkin
 
-## Expenses Parser (Chrome extension)
+## Парсер расходов (расширение Chrome)
 
-Manifest V3 extension that parses **T Bank / Ozon / Yandex** statements and appends expenses to Google Sheets via user OAuth.
+Расширение Manifest V3: разбор выписок **T Bank / Ozon / Яндекс** и запись в Google Таблицы через пользовательский OAuth.
 
-See **[chrome-extension/README.md](chrome-extension/README.md)** for load-unpacked install and OAuth client setup.
+Установка (Load unpacked) и OAuth: **[chrome-extension/README.md](chrome-extension/README.md)**.

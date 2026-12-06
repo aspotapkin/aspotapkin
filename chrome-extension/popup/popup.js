@@ -87,7 +87,7 @@ function sendMessage(message) {
         resolve({ ok: false, error: chrome.runtime.lastError.message });
         return;
       }
-      resolve(response || { ok: false, error: "empty response" });
+      resolve(response || { ok: false, error: "пустой ответ" });
     });
   });
 }
@@ -100,7 +100,7 @@ async function connect(interactive) {
     if (interactive) {
       setHint(
         els.sheetStatus,
-        `OAuth: ${res.error}. Проверьте client_id в manifest.json / config.js.`,
+        `OAuth: ${res.error}. Проверьте client_id в manifest.json и config.js.`,
         "error",
       );
     }
@@ -190,10 +190,26 @@ async function parseFiles() {
   }
 }
 
+const BANK_LABELS = {
+  tbank: "T Bank",
+  ozon: "Ozon",
+  yandex: "Яндекс",
+};
+
+function formatBankList(raw) {
+  return String(raw)
+    .split(",")
+    .map((part) => {
+      const key = part.trim();
+      return BANK_LABELS[key] || key;
+    })
+    .join(", ");
+}
+
 function formatSummary(state) {
   const lines = [
     `Файлы: ${state.files.join(", ")}`,
-    `Банк: ${state.bank}`,
+    `Банк: ${formatBankList(state.bank)}`,
     `Всего расходов: ${state.expenses.length}`,
     "",
   ];

@@ -41,6 +41,6 @@ export async function detectBank(filename, data = null, pdfText = null) {
   }
 
   throw new Error(
-    `Cannot detect bank for ${filename}. Choose T Bank / Ozon / Yandex manually.`,
+    `Не удалось определить банк для «${filename}». Выберите T Bank / Ozon / Яндекс вручную.`,
   );
 }

@@ -22,7 +22,7 @@ function getAuthToken(interactive) {
   return new Promise((resolve, reject) => {
     chrome.identity.getAuthToken({ interactive }, (token) => {
       if (chrome.runtime.lastError || !token) {
-        reject(new Error(chrome.runtime.lastError?.message || "OAuth token unavailable"));
+        reject(new Error(chrome.runtime.lastError?.message || "Токен OAuth недоступен"));
         return;
       }
       resolve(token);

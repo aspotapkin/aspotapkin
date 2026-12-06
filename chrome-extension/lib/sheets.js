@@ -40,7 +40,7 @@ async function sheetsFetch(token, path, options = {}) {
     } catch {
       detail = await res.text();
     }
-    throw new Error(`Sheets API ${res.status}: ${detail}`);
+    throw new Error(`Ошибка Sheets API ${res.status}: ${detail}`);
   }
   if (res.status === 204) return null;
   return res.json();

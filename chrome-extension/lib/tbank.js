@@ -88,7 +88,7 @@ export function parseTbank(data) {
   const bytes = data instanceof Uint8Array ? data : new Uint8Array(data);
   const text = decodeCsv(bytes);
   const rows = parseSemicolonCsv(text);
-  if (!rows.length) throw new Error("T Bank CSV has no header");
+  if (!rows.length) throw new Error("В CSV T Bank нет заголовка");
 
   const header = rows[0].map((h) => h.trim());
   const idx = (name) => header.indexOf(name);
